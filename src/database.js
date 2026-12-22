@@ -360,7 +360,7 @@ export function DPRODUCT(database, field, criteria) {
  */
 export function DSTDEV(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
