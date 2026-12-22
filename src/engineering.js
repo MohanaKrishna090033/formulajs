@@ -135,7 +135,7 @@ export function BIN2HEX(number, places) {
   const stringified = number.toString()
 
   if (stringified.length === 10 && stringified.substring(0, 1) === '1') {
-    return (1099511627264 + parseInt(stringified.substring(1), 2)).toString(16)
+    return (1099511627264 + Number.parseInt(stringified.substring(1), 2)).toString(16)
   }
 
   // Convert binary number to hexadecimal
