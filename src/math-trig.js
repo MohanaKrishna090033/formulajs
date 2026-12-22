@@ -320,7 +320,7 @@ export function ATANH(number) {
 
   let result = Math.log((1 + number) / (1 - number)) / 2
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.num
   }
 
