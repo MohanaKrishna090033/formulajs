@@ -950,7 +950,7 @@ export function ERF(lower_limit, upper_limit) {
  */
 export function ERFC(x) {
   // Return error if x is not a number
-  if (isNaN(x)) {
+  if (Number.isNaN(Number(x))) {
     return error.value
   }
 
