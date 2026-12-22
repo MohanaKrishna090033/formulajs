@@ -374,7 +374,7 @@ export function PROPER(text) {
     return text
   }
 
-  if (isNaN(text) && typeof text === 'number') {
+  if (Number.isNaN(Number(text)) && typeof text === 'number') {
     return error.value
   }
 
