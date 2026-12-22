@@ -48,7 +48,7 @@ export function ISBLANK(value) {
 export function ISERR(value) {
   return (
     [error.value, error.ref, error.div0, error.num, error.name, error.nil].indexOf(value) >= 0 ||
-    (typeof value === 'number' && (isNaN(value) || !isFinite(value)))
+    (typeof value === 'number' && (Number.isNaN(value) || !isFinite(value)))
   )
 }
 
