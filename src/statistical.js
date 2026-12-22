@@ -1724,7 +1724,7 @@ export function MEDIAN() {
 
   let result = jStat.median(range)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(Number(result))) {
     result = error.num
   }
 
