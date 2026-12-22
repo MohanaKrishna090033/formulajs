@@ -2651,7 +2651,7 @@ export function STDEVPA() {
 
   let result = Math.sqrt(v)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.num
   }
 
