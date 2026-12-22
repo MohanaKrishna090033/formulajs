@@ -360,7 +360,7 @@ export function parseNumber(string) {
     string = +string
   }
 
-  if (!isNaN(string) && string !== '') {
+  if (!Number.isNaN(Number(string)) && string !== '') {
     return parseFloat(string)
   }
 

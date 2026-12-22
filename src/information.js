@@ -48,7 +48,7 @@ export function ISBLANK(value) {
 export function ISERR(value) {
   return (
     [error.value, error.ref, error.div0, error.num, error.name, error.nil].indexOf(value) >= 0 ||
-    (typeof value === 'number' && (isNaN(value) || !isFinite(value)))
+    (typeof value === 'number' && (Number.isNaN(value) || !Number.isFinite(value)))
   )
 }
 
@@ -121,7 +121,7 @@ export function ISNONTEXT(value) {
  * @returns
  */
 export function ISNUMBER(value) {
-  return typeof value === 'number' && !isNaN(value) && isFinite(value)
+  return typeof value === 'number' && !Number.isNaN(value) && isFinite(value)
 }
 
 /**

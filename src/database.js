@@ -99,7 +99,7 @@ function findResultIndex(database, criterias) {
  */
 export function DAVERAGE(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -134,7 +134,7 @@ export function DAVERAGE(database, field, criteria) {
  */
 export function DCOUNT(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -169,7 +169,7 @@ export function DCOUNT(database, field, criteria) {
  */
 export function DCOUNTA(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -204,7 +204,7 @@ export function DCOUNTA(database, field, criteria) {
  */
 export function DGET(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -244,7 +244,7 @@ export function DGET(database, field, criteria) {
 export function DMAX(database, field, criteria) {
   // Return error if field is not a number and not a string
 
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -281,7 +281,7 @@ export function DMAX(database, field, criteria) {
  */
 export function DMIN(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -318,7 +318,7 @@ export function DMIN(database, field, criteria) {
  */
 export function DPRODUCT(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -360,7 +360,7 @@ export function DPRODUCT(database, field, criteria) {
  */
 export function DSTDEV(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -397,7 +397,7 @@ export function DSTDEV(database, field, criteria) {
  */
 export function DSTDEVP(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -434,7 +434,7 @@ export function DSTDEVP(database, field, criteria) {
  */
 export function DSUM(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -469,7 +469,7 @@ export function DSUM(database, field, criteria) {
  */
 export function DVAR(database, field, criteria) {
   // Return error if field is not a number and not a string
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 
@@ -505,7 +505,7 @@ export function DVAR(database, field, criteria) {
 export function DVARP(database, field, criteria) {
   // Return error if field is not a number and not a string
 
-  if (isNaN(field) && typeof field !== 'string') {
+  if (Number.isNaN(Number(field)) && typeof field !== 'string') {
     return error.value
   }
 

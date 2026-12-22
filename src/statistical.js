@@ -1724,7 +1724,7 @@ export function MEDIAN() {
 
   let result = jStat.median(range)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(Number(result))) {
     result = error.num
   }
 
@@ -2601,7 +2601,7 @@ STDEV.P = function () {
 
   let result = Math.sqrt(v)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.num
   }
 
@@ -2651,7 +2651,7 @@ export function STDEVPA() {
 
   let result = Math.sqrt(v)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.num
   }
 
@@ -2936,7 +2936,7 @@ VAR.P = function () {
 
   result = sigma / n
 
-  if (isNaN(result)) {
+  if (Number.isNaN(Number(result))) {
     result = error.num
   }
 
@@ -3039,7 +3039,7 @@ export function VARPA() {
 
   result = sigma / count
 
-  if (isNaN(result)) {
+  if (Number.isNaN(Number(result))) {
     result = error.num
   }
 

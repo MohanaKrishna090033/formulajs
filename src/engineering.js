@@ -110,7 +110,7 @@ export function BIN2DEC(number) {
   const stringified = number.toString()
 
   if (stringified.length === 10 && stringified.substring(0, 1) === '1') {
-    return parseInt(stringified.substring(1), 2) - 512
+    return Number.parseInt(stringified.substring(1), 2) - 512
   } else {
     return result
   }
@@ -135,7 +135,7 @@ export function BIN2HEX(number, places) {
   const stringified = number.toString()
 
   if (stringified.length === 10 && stringified.substring(0, 1) === '1') {
-    return (1099511627264 + parseInt(stringified.substring(1), 2)).toString(16)
+    return (1099511627264 + Number.parseInt(stringified.substring(1), 2)).toString(16)
   }
 
   // Convert binary number to hexadecimal
@@ -146,7 +146,7 @@ export function BIN2HEX(number, places) {
     return result
   } else {
     // Return error if places is nonnumeric
-    if (isNaN(places)) {
+    if (Number.isNaN(Number(places))) {
       return error.value
     }
 
@@ -182,7 +182,7 @@ export function BIN2OCT(number, places) {
   const stringified = number.toString()
 
   if (stringified.length === 10 && stringified.substring(0, 1) === '1') {
-    return (1073741312 + parseInt(stringified.substring(1), 2)).toString(8)
+    return (1073741312 + Number.parseInt(stringified.substring(1), 2)).toString(8)
   }
 
   // Convert binary number to octal
@@ -193,7 +193,7 @@ export function BIN2OCT(number, places) {
     return result
   } else {
     // Return error if places is nonnumeric
-    if (isNaN(places)) {
+    if (Number.isNaN(Number(places))) {
       return error.value
     }
 
@@ -950,7 +950,7 @@ export function ERF(lower_limit, upper_limit) {
  */
 export function ERFC(x) {
   // Return error if x is not a number
-  if (isNaN(x)) {
+  if (Number.isNaN(Number(x))) {
     return error.value
   }
 
@@ -1934,7 +1934,7 @@ export function OCT2BIN(number, places) {
   const negative = !!(number.length === 10 && number.substring(0, 1) === '7')
 
   // Convert octal number to decimal
-  const decimal = negative ? parseInt(number, 8) - 1073741824 : parseInt(number, 8)
+  const decimal = negative ? Number.parseInt(number, 8) - 1073741824 : Number.parseInt(number, 8)
 
   // Return error if number is lower than -512 or greater than 511
   if (decimal < -512 || decimal > 511) {
@@ -1954,7 +1954,7 @@ export function OCT2BIN(number, places) {
     return result
   } else {
     // Return error if places is nonnumeric
-    if (isNaN(places)) {
+    if (Number.isNaN(Number(places))) {
       return error.value
     }
 
@@ -2023,7 +2023,7 @@ export function OCT2HEX(number, places) {
     return result
   } else {
     // Return error if places is nonnumeric
-    if (isNaN(places)) {
+    if (Number.isNaN(Number(places))) {
       return error.value
     }
 

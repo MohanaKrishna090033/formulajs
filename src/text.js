@@ -59,7 +59,7 @@ export function CODE(text) {
   text = text || ''
   let result = text.charCodeAt(0)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.value
   }
 
@@ -109,7 +109,7 @@ export const CONCAT = CONCATENATE
  */
 export function DOLLAR(number, decimals = 2) {
   number = utils.parseNumber(number)
-  if (isNaN(number)) {
+  if (Number.isNaN(Number(number))) {
     return error.value
   }
 
@@ -196,7 +196,7 @@ export function FIND(find_text, within_text, start_num) {
  */
 export function FIXED(number, decimals = 2, no_commas = false) {
   number = utils.parseNumber(number)
-  if (isNaN(number)) {
+  if (Number.isNaN(Number(number))) {
     return error.value
   }
 
@@ -374,7 +374,7 @@ export function PROPER(text) {
     return text
   }
 
-  if (isNaN(text) && typeof text === 'number') {
+  if (Number.isNaN(Number(text)) && typeof text === 'number') {
     return error.value
   }
 
@@ -723,7 +723,7 @@ export function VALUE(text) {
 
   let output = Number(text)
 
-  if (isNaN(output)) {
+  if (Number.isNaN(output)) {
     return error.value
   }
 
