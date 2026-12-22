@@ -1934,7 +1934,7 @@ export function OCT2BIN(number, places) {
   const negative = !!(number.length === 10 && number.substring(0, 1) === '7')
 
   // Convert octal number to decimal
-  const decimal = negative ? parseInt(number, 8) - 1073741824 : parseInt(number, 8)
+  const decimal = negative ? Number.parseInt(number, 8) - 1073741824 : Number.parseInt(number, 8)
 
   // Return error if number is lower than -512 or greater than 511
   if (decimal < -512 || decimal > 511) {
