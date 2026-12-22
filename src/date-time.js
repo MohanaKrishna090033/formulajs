@@ -367,7 +367,7 @@ export function EOMONTH(start_date, months) {
     return start_date
   }
 
-  if (isNaN(months)) {
+  if (Number.isNaN(Number(months))) {
     return error.value
   }
 
