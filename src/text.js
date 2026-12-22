@@ -59,7 +59,7 @@ export function CODE(text) {
   text = text || ''
   let result = text.charCodeAt(0)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.value
   }
 
