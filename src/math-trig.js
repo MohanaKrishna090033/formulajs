@@ -109,7 +109,7 @@ export function ACOTH(number) {
 
   let result = 0.5 * Math.log((number + 1) / (number - 1))
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.num
   }
 
