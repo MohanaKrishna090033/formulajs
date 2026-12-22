@@ -41,7 +41,7 @@ export function ACOS(number) {
 
   let result = Math.acos(number)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.num
   }
 
