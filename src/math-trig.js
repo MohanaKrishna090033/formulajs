@@ -65,7 +65,7 @@ export function ACOSH(number) {
 
   let result = Math.log(number + Math.sqrt(number * number - 1))
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.num
   }
 
