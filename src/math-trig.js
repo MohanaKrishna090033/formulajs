@@ -644,7 +644,7 @@ export function DECIMAL(text, radix) {
 
   const result = parseInt(text, radix)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     return error.num
   }
 
