@@ -110,7 +110,7 @@ export function BIN2DEC(number) {
   const stringified = number.toString()
 
   if (stringified.length === 10 && stringified.substring(0, 1) === '1') {
-    return parseInt(stringified.substring(1), 2) - 512
+    return Number.parseInt(stringified.substring(1), 2) - 512
   } else {
     return result
   }
