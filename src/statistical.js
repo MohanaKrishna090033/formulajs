@@ -3039,7 +3039,7 @@ export function VARPA() {
 
   result = sigma / count
 
-  if (isNaN(result)) {
+  if (Number.isNaN(Number(result))) {
     result = error.num
   }
 
