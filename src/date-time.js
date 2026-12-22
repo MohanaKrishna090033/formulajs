@@ -193,7 +193,7 @@ export function DATEVALUE(date_text) {
 
   const date = Date.parse(date_text)
 
-  if (isNaN(date)) {
+  if (Number.isNaN(date)) {
     return error.value
   }
 
