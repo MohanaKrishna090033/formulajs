@@ -196,7 +196,7 @@ export function FIND(find_text, within_text, start_num) {
  */
 export function FIXED(number, decimals = 2, no_commas = false) {
   number = utils.parseNumber(number)
-  if (isNaN(number)) {
+  if (Number.isNaN(Number(number))) {
     return error.value
   }
 
