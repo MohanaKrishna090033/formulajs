@@ -1226,7 +1226,7 @@ export function POWER(number, power) {
 
   const result = Math.pow(number, power)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     return error.num
   }
 
