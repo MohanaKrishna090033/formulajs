@@ -723,7 +723,7 @@ export function VALUE(text) {
 
   let output = Number(text)
 
-  if (isNaN(output)) {
+  if (Number.isNaN(output)) {
     return error.value
   }
 
