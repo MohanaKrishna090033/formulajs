@@ -182,7 +182,7 @@ export function BIN2OCT(number, places) {
   const stringified = number.toString()
 
   if (stringified.length === 10 && stringified.substring(0, 1) === '1') {
-    return (1073741312 + parseInt(stringified.substring(1), 2)).toString(8)
+    return (1073741312 + Number.parseInt(stringified.substring(1), 2)).toString(8)
   }
 
   // Convert binary number to octal
