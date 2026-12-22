@@ -146,7 +146,7 @@ export function BIN2HEX(number, places) {
     return result
   } else {
     // Return error if places is nonnumeric
-    if (isNaN(places)) {
+    if (Number.isNaN(Number(places))) {
       return error.value
     }
 
