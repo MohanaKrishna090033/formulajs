@@ -239,7 +239,7 @@ export function ASIN(number) {
 
   let result = Math.asin(number)
 
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     result = error.num
   }
 
