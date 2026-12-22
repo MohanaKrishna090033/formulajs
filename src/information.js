@@ -121,7 +121,7 @@ export function ISNONTEXT(value) {
  * @returns
  */
 export function ISNUMBER(value) {
-  return typeof value === 'number' && !isNaN(value) && isFinite(value)
+  return typeof value === 'number' && !Number.isNaN(value) && isFinite(value)
 }
 
 /**
