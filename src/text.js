@@ -109,7 +109,7 @@ export const CONCAT = CONCATENATE
  */
 export function DOLLAR(number, decimals = 2) {
   number = utils.parseNumber(number)
-  if (isNaN(number)) {
+  if (Number.isNaN(Number(number))) {
     return error.value
   }
 
