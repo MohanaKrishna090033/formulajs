@@ -193,7 +193,7 @@ export function BIN2OCT(number, places) {
     return result
   } else {
     // Return error if places is nonnumeric
-    if (isNaN(places)) {
+    if (Number.isNaN(Number(places))) {
       return error.value
     }
 
