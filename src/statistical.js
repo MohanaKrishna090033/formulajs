@@ -2936,7 +2936,7 @@ VAR.P = function () {
 
   result = sigma / n
 
-  if (isNaN(result)) {
+  if (Number.isNaN(Number(result))) {
     result = error.num
   }
 
